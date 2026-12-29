@@ -22,5 +22,9 @@ vite.config.ts.timestamp-*
 **/.impeccable/live/*.png
 # impeccable-ignore-end
 
-
-.devcontainer/.git-identity
+# Local tooling and notes
+/.*/
+!/.github/
+!/.impeccable/
+*.local.md
+/private/
